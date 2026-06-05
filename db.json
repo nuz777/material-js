@@ -1,0 +1,52 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "Manager User",
+      "email": "manager@empresa.com",
+      "password": "123456",
+      "role": "MANAGER"
+    },
+    {
+      "id": 2,
+      "name": "Collaborator User",
+      "email": "collab@empresa.com",
+      "password": "123456",
+      "role": "COLLABORATOR"
+    }
+  ],
+  "projects": [
+    {
+      "id": 1,
+      "name": "Plataforma E-commerce",
+      "description": "Desarrollo de tienda online con React",
+      "status": "activo",
+      "createdAt": "2025-01-15",
+      "responsable": "Manager User"
+    },
+    {
+      "id": 2,
+      "name": "App Mobile",
+      "description": "Aplicación móvil para inventarios",
+      "status": "finalizado",
+      "createdAt": "2025-02-20",
+      "responsable": "Manager User"
+    },
+    {
+      "id": 3,
+      "name": "Dashboard Analytics",
+      "description": "Panel de análisis de datos",
+      "status": "pendiente",
+      "createdAt": "2025-03-10",
+      "responsable": "Collaborator User"
+    },
+    {
+      "id": 4,
+      "name": "API REST",
+      "description": "Diseño de API para servicios internos",
+      "status": "pendiente",
+      "createdAt": "2025-04-05",
+      "responsable": "Collaborator User"
+    }
+  ]
+}
